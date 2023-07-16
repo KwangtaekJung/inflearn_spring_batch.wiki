@@ -1,6 +1,7 @@
 ## 섹션 0. 강좌 소개
-서론
-목차 / 개발 환경 및 선수 지식
+- 서론
+- 목차 / 개발 환경 및 선수 지식
+- https://github.com/onjsdnjs/spring-batch-lecture
 
 ## 섹션 1. 스프링 배치 소개
 개요 및 아키텍처
