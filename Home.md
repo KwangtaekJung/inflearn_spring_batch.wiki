@@ -41,6 +41,7 @@ SimpleJob 아키텍처
 
 ## 섹션 5. 스프링 배치 실행 - Step
 - StepBuilderFactory
+  - StepBuilder -> TaskletStep, SimpleStep, JobStep, FlowStep
 - TaskletStep - 개념 및 API 소개
 - TaskletStep - tasklet()
 - TaskletStep - startLimit() / allowStartIfComplete()
