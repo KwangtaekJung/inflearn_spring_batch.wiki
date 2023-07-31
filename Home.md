@@ -40,12 +40,12 @@ SimpleJob - incrementer()
 SimpleJob 아키텍처
 
 ## 섹션 5. 스프링 배치 실행 - Step
-StepBuilderFactory
-TaskletStep - 개념 및 API 소개
-TaskletStep - tasklet()
-TaskletStep - startLimit() / allowStartIfComplete()
-TaskletStep 아키텍처
-JobStep
+- StepBuilderFactory
+- TaskletStep - 개념 및 API 소개
+- TaskletStep - tasklet()
+- TaskletStep - startLimit() / allowStartIfComplete()
+- TaskletStep 아키텍처
+- JobStep
 
 ## 섹션 6. 스프링 배치 실행 - Flow
 FlowJob - 개념 및 API 소개
