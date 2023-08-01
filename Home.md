@@ -70,12 +70,13 @@
     - BatchStatus: 마지막 Flow의 FlowExecutionStatus 값을 Job의 최종 BatchStatus 값으로 반영
     - ExitStatus: 마지막 Flow의 FlowExecutionStatus 값을 Job의 최종 ExitStatus 값으로 반영
 - Transition 
-  - on() 
+  - on() -> SimpleJob 에서 on() 호출하면 FlowJob으로 전환된다.
   - to()
-  - stop()
-  - fail()
-  - end()
-  - stopAndRestart()
+  - job을 중단하거나 종료하는 Transition API
+    - stop()
+    - fail()
+    - end() -> Step의 ExitStatus가 FAILED 이더라도 Job의 BatchStatus가 COMPLETED로 종료하도록 하며 이 때 Job의 재시작은 불가능함.
+    - stopAndRestart()
 - 사용자 정의 ExitStatus
 - JobExecutionDecider
 - FlowJob 아키텍처
