@@ -69,7 +69,13 @@
   - FlowJob
     - BatchStatus: 마지막 Flow의 FlowExecutionStatus 값을 Job의 최종 BatchStatus 값으로 반영
     - ExitStatus: 마지막 Flow의 FlowExecutionStatus 값을 Job의 최종 ExitStatus 값으로 반영
-- Transition - on() / to() / stop(), fail(), end(), stopAndRestart()
+- Transition 
+  - on() 
+  - to()
+  - stop()
+  - fail()
+  - end()
+  - stopAndRestart()
 - 사용자 정의 ExitStatus
 - JobExecutionDecider
 - FlowJob 아키텍처
