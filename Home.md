@@ -59,7 +59,16 @@
 ## 섹션 6. 스프링 배치 실행 - Flow
 - FlowJob - 개념 및 API 소개
 - FlowJob - start() / next()
-- Transition - 배치상태 유형 (BatchStatus / ExitStatus / FlowExecutionStatus)
+- Transition - 배치 상태 유형
+  - BatchStatus (COMPLETED, STARTING, STARTED, STOPPING, STOPPED, FAILED, ABANDONED, UNKNOWN)
+  - ExitStatus (UNKNOWN, EXECUTING, COMPLETED, NOOP, FAILED, STOPPED)
+  - FlowExecutionStatus (COMPLETED, STOPPED, FAILED, UNKNOWN)
+  - SimpleJob
+    - BatchStatus: 마지막 Step의 BatchStatus 값을 Job의 최종 BatchStatus 값으로 반영 
+    - ExisStatus: 마지막 Step의 ExitStatus 값을 최종 ExitStatus 값으로 반
+  - FlowJob
+    - BatchStatus: 마지막 Flow의 FlowExecutionStatus 값을 Job의 최종 BatchStatus 값으로 반영
+    - ExitStatus: 마지막 Flow의 FlowExecutionStatus 값을 Job의 최종 ExitStatus 값으로 반영
 - Transition - on() / to() / stop(), fail(), end(), stopAndRestart()
 - 사용자 정의 ExitStatus
 - JobExecutionDecider
