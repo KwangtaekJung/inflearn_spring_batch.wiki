@@ -78,6 +78,8 @@
     - end() -> Step의 ExitStatus가 FAILED 이더라도 Job의 BatchStatus가 COMPLETED로 종료하도록 하며 이 때 Job의 재시작은 불가능함.
     - stopAndRestart()
 - 사용자 정의 ExitStatus
+  - Step의 최종 결과가 COMPLETED일지라도,
+  - Step 결과에 대한 조건부가 정의되지 않은 경우에는 해당 Job을 Failed 처리한다.
 - JobExecutionDecider
 - FlowJob 아키텍처
 - SimpleFlow - 개념 및 API 소개
