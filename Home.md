@@ -131,6 +131,9 @@
 ## 섹션 11. 스프링 배치 반복 및 오류 제어
 - 목차 소개
 - Repeat
+  - RepeatStatus
+  - CompletionPolicy
+  - ExceptionHandler
 - FaultTolerant
 - Skip
 - Retry (1)
