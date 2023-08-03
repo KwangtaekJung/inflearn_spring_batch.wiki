@@ -144,10 +144,15 @@
 ## 섹션 12. 스프링 배치 멀티 스레드 프로세싱
 - 기본 개념
   - AsyncItemProcessor / AsyncItemWriter `->하나의 Step 내에서 병렬 처리`
+    - ItemProcessor에게 별도의 스레드가 할당되어 작업을 처리하는 방식
   - Multi-threaded Step `->하나의 Step 내에서 병렬 처리`
+    - Step 내 Chunk 구조인 ItemReader, ItemProcessor, ItemWriter 마다 스레드가 할당되어 실행하는 방법
   - Remote Chunking `->Spring Integration과 같이 학습 필요`
+    - 분산환경처럼 Step 처리가 여러 프로세스로 분할되어 외부의 다른 서버로 전송되어 처리하는 방식
   - Parallel Steps `->여러 Step을 병렬로 실행`
+    - Step 마다 스레드가 할당되어 여러개의 Step을 병렬로 실행하는 방법
   - Partitioning `->여러 Step을 병렬로 실행`
+    - Master/Slave 방식으로 Master가 데이터를 파티셔닝한 다음 각 파티션에게 스레드를 할당하여 Slave가 독립적으로 작동하는 방식 
 - AsyncItemProcessor / AsyncItemWriter
 - Multi-threaded Step
 - Parallel Steps
