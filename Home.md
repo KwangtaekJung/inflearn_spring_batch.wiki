@@ -143,6 +143,11 @@
 
 ## 섹션 12. 스프링 배치 멀티 스레드 프로세싱
 - 기본 개념
+  - AsyncItemProcessor / AsyncItemWriter `->하나의 Step 내에서 병렬 처리`
+  - Multi-threaded Step `->하나의 Step 내에서 병렬 처리`
+  - Remote Chunking `->Spring Integration과 같이 학습 필요`
+  - Parallel Steps `->여러 Step을 병렬로 실행`
+  - Partitioning `->여러 Step을 병렬로 실행`
 - AsyncItemProcessor / AsyncItemWriter
 - Multi-threaded Step
 - Parallel Steps
