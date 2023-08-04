@@ -167,8 +167,19 @@
 - SkipListener & RetryListener
 
 ## 섹션 14. 스프링 배치 테스트 및 운영
-- Spring Batch Test
-- JobExplorer / JobRegistry / JobOperator
+- @SpringBatchTest
+  - 자동으로 ApplicationContext에 테스트에 필요한 여러 유틸 Bean을 등록해 주는 Annotation
+    - JobLauncherTestUtils
+    - JobRepositoryTestUtils
+    - StepScopeTestExecutionListener
+    - JobScopeTestExecutionListener
+- JobExplorer
+  - JobRepository의 readonly 버전
+  - 실행 중인 Job의 실행 정보인 JobExecution 또는 Step의 실행 정보인 StepExecution을 조회할 수 있다.
+- JobRegistry
+  - 생성된 Job을 자동으로 등록, 추적 및 관리하며 여러 곳에서 job을 생성한 경우 ApplicationContext에서 job을 수집해서 사용할 수 있다.
+- JobOperator
+  - JobExplorer, JobRepository, JobRegistry, JobLauncher를 포함하고 있으며 배치의 중단, 재시작, job 요약 등의 모니터링이 가능하다.
 
 ## 섹션 15. 실전! 스프링 배치 어플리케이션 개발
 - 어플리케이션 예제 (1)
