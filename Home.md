@@ -132,8 +132,16 @@
 - 목차 소개
 - Repeat
   - RepeatStatus
+    - 스프링 배치의 처리가 끝나는지 판별하기 위한 열거형
+      - RepeatStatus.CONTINUABLE
+      - RepeatStatus.FINISHED
   - CompletionPolicy
+    - RepeatTemplate의 iterate 메소드 안에서 반복을 중단할지 결정
+    - 실행 횟수 또는 완료 시기, 오류 발생 시 할 작업에 대한 반복 여부 결정
+    - 정상 종료를 알리는데 사용된다.
   - ExceptionHandler
+    - RepeatCallback 안에서 예외가 발생하면 RepeatTempate가 ExceptionHandler를 참조해서 예외를 다시 던질지 여부 결정
+    - 비정상 종료를 알리는데 사용된다.
 - FaultTolerant
 - Skip
 - Retry (1)
