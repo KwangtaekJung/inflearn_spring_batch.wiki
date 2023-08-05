@@ -92,6 +92,8 @@
 ## 섹션 7. 스프링 배치 청크 프로세스 이해
 - 목차 소개
 - Chunk
+  - 여러 개의 아이템을 묶은 하나의 덩어리, 블록을 의미한다.
+  - 한번에 하나씩 아이템을 입력 받아 Chunk 단위로 덩어리로 만든 후 Chunk 단위로 트랜잭션을 처리함. 즉, Chunk 단위의 Commit과 Rollback이 이루어짐.
 - ChunkOrientedTasklet - 개념 및 API 소개
 - ChunkOrientedTasklet - ChunkProvider / ChunkProcessor
 - ItemReader / ItemWriter / ItemProcessor 이해
