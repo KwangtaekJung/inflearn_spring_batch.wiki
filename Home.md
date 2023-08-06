@@ -110,6 +110,8 @@
   - 데이터를 출력하기 전에 데이터를 가공, 변형, 필터링하는 역할
   - ChunkOrientedTasklet 실행 시 선택적 요소이기 때문에 반드시 필요한 것은 아니다.
 - ItemStream
+  - ItmReader와 ItemWriter 처리 과정 중 상태를 저장하고 오류가 발생하면 해당 상태를 참조하여 실패한 곳에서 재 시작하도록 지원한다.
+  - 어디에 저장하는가? 
 - Chunk Process 아키텍처
 
 ## 섹션 8. 스프링 배치 청크 프로세스 활용 - ItemReader
