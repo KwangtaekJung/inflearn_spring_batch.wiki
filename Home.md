@@ -96,7 +96,19 @@
   - 한번에 하나씩 아이템을 입력 받아 Chunk 단위로 덩어리로 만든 후 Chunk 단위로 트랜잭션을 처리함. 즉, Chunk 단위의 Commit과 Rollback이 이루어짐.
 - ChunkOrientedTasklet - 개념 및 API 소개
 - ChunkOrientedTasklet - ChunkProvider / ChunkProcessor
-- ItemReader / ItemWriter / ItemProcessor 이해
+- ItemReader
+  - 다양한 입력으로부터 데이터를 읽어서 제공하는 인터페이스
+    - FlatFile - csv, txt
+    - XML, Json
+    - Database
+    - JMS, RabbitMQ와 같은 Message Queuing 서비스
+    - Custom Reader - 구현 시 멀티 스레드 환경에서 스레드에 안전하게 구현할 필요가 있음.
+- ItemWriter
+  - Chunk 단위로 데이터를 받아 일괄 출력 작업을 위한 인터페이스
+  - 아이템 하나가 아닌 아이템 리스트를 전달 받는다. 
+- ItemProcessor
+  - 데이터를 출력하기 전에 데이터를 가공, 변형, 필터링하는 역할
+  - ChunkOrientedTasklet 실행 시 선택적 요소이기 때문에 반드시 필요한 것은 아니다.
 - ItemStream
 - Chunk Process 아키텍처
 
