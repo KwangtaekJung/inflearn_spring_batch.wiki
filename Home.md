@@ -185,7 +185,17 @@
 
 ## 섹션 13. 스프링 배치 이벤트 리스너
 - 기본 개념
-- JobExecutionListener / StepExecutionListener
+  - 구현 방법
+    - Annoation 방식
+    - Interface 방식
+  - Listener 등록 시 Object 타입으로도 등록이 가능하다.
+- JobExecutionListener
+  - Job의 성공 여부와 상관없이 호출된다.
+  - 성공/실패 여부는 JobExecution을 통해 알 수 있다.
+- StepExecutionListener
+  - Job/Step의 성공 여부와 상관없이 호출된다.
+  - 성공/실패 여부는 StepExecution을 통해 알 수 있다.
+  - ExitStatus를 변경하면 최종 종료 코드로 반영된다.
 - ChunkListener / ItemReadListener /ItemProcessListener /ItemWriteListener
 - SkipListener & RetryListener
 
